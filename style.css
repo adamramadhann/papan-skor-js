@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://images.pexels.com/photos/34936686/pexels-photo-34936686.jpeg");
+}
+
+.countainer-card {
+    width: 450px;
+    height: 250px;
+    border: 2px solid gray;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: white;
+}
+
+.countainer-card p {
+    font-size: 30px;
+}
+
+.perent-btn {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.perent-btn button {
+    width: 100px;
+    height: 30px;
+}
